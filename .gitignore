@@ -1,0 +1,72 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# --- Virtual environment ---
+venv/
+.env/
+.env
+.envrc
+*.venv
+.venv/
+ENV/
+env/
+env.bak/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.nbconvert.ipynb
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.swp
+*.swo
+*.tmp
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.iml
+
+# --- Data ---
+data/raw/*
+data/processed/*
+!data/processed/artists_dashboard.csv
+!data/processed/genres_dashboard.csv
+!data/processed/tracks_dashboard.csv
+!data/processed/spotify_clean.csv
+
+# --- Tableau / Dashboard ---
+dashboard/*.twb
+dashboard/*.twbx
+dashboard/*.pdf
+
+# Keep only screenshots
+!dashboard/screenshots/
+dashboard/screenshots/*.DS_Store
+
+# --- SQL dump or exports ---
+*.sql~
+*.bak
+*.dump
+
+# --- Other temporary files ---
+*.tar.gz
+*.zip
+*.rar
+*.7z
+*.bak
+*.old
+*.orig
+*.out
+*.tmp
